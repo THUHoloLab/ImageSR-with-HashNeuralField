@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated manuscript, Pixel super-resolution imaging with a hash-encoded neural field."
+title: "HN-PSR"
+type: software
+version: 0.2.0
+authors:
+  - family-names: Lian
+    given-names: Qiushuang
+  - family-names: Zhang
+    given-names: Shuhe
+  - family-names: Cao
+    given-names: Liangcai

@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hnpsr"
+version = "0.2.0"
+description = "Pixel super-resolution from a burst of images using a hash-encoded neural field"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    {name = "Qiushuang Lian"},
+    {name = "Shuhe Zhang"},
+    {name = "Liangcai Cao"},
+]
+dependencies = [
+    "numpy>=1.26",
+    "opencv-python-headless>=4.8",
+    "Pillow>=10",
+    "torch>=2.5",
+]
+
+[project.scripts]
+hnpsr = "hnpsr.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
